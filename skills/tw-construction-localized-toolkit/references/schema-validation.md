@@ -95,7 +95,7 @@ class SchemaValidator:
 
     # Custom type patterns
     PATTERNS = {
-        SchemaType.PCCES_CODE: r'^[MLEW]?\d{5}[0-9A-Z]{5}(?:[0-9A-Z]{2})?$',
+        SchemaType.PCCES_CODE: r'^(?:\d{5}[0-9A-Z]{5}|[MW]\d{5}[0-9A-Z]{5}|[LE][0-9A-Z]{12})$',
         SchemaType.GUID: r'^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$',
         SchemaType.CURRENCY: r'^-?\d+(\.\d{2})?$',
         SchemaType.DATE: r'^\d{4}-\d{2}-\d{2}$',

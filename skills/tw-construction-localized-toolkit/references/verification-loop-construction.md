@@ -175,7 +175,7 @@ def verify_standards_compliance(output: dict) -> VerificationResult:
 ```
 
 #### Standards Compliance Checklist
-- [ ] PCCES 編碼格式正確（10 碼或 12 碼，末碼為計價單位碼）
+- [ ] PCCES 編碼格式正確（工作項目 10 碼；M、W 共 11 碼；L、E 共 13 碼）
 - [ ] ISO dates (YYYY-MM-DD)
 - [ ] Currency format consistent
 - [ ] Measurement units consistent (metric/imperial)

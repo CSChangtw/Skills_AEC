@@ -96,7 +96,7 @@ class StandardsComplianceChecker:
             Standard.PCCES: [
                 {"id": "PCC-001", "name": "章碼", "field": "chapter", "pattern": r"^\d{5}$"},
                 {"id": "PCC-002", "name": "工項編碼", "field": "code",
-                 "pattern": r"^[MLEW]?\d{5}[0-9A-Z]{5}([0-9A-Z]{2})?$"},
+                 "pattern": r"^(?:\d{5}[0-9A-Z]{5}|[MW]\d{5}[0-9A-Z]{5}|[LE][0-9A-Z]{12})$"},
             ],
             Standard.MASTERFORMAT: [
                 {"id": "MF-001", "name": "Division format", "field": "division",

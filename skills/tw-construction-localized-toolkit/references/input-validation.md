@@ -119,8 +119,8 @@ class CostEstimateValidator:
 
             # Check for valid PCCES code
             if item.get('pcces_code'):
-                if not re.match(r'^[MLEW]?\d{5}[0-9A-Z]{5}(?:[0-9A-Z]{2})?$', item['pcces_code']):
-                    result.add_warning(f"line_items[{i}].pcces_code", f"Invalid PCCES code format: {item['pcces_code']}", suggestion="格式：5 碼章碼＋5 或 7 碼細目碼")
+                if not re.match(r'^(?:\d{5}[0-9A-Z]{5}|[MW]\d{5}[0-9A-Z]{5}|[LE][0-9A-Z]{12})$', item['pcces_code']):
+                    result.add_warning(f"line_items[{i}].pcces_code", f"Invalid PCCES code format: {item['pcces_code']}", suggestion="格式：工作項目 10 碼；M、W 共 11 碼；L、E 共 13 碼")
 
             # Check for zero amounts
             amount = item.get('quantity', 0) * item.get('unit_cost', 0)

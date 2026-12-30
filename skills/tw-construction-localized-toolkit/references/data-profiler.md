@@ -71,7 +71,7 @@ class ConstructionDataProfiler:
 
     # Known construction data patterns
     CONSTRUCTION_PATTERNS = {
-        'pcces_code': r'^[MLEW]?\d{5}[0-9A-Z]{5}(?:[0-9A-Z]{2})?$',
+        'pcces_code': r'^(?:\d{5}[0-9A-Z]{5}|[MW]\d{5}[0-9A-Z]{5}|[LE][0-9A-Z]{12})$',
         'project_id': r'^[A-Z]{2,4}[-_]?\d{3,6}$',
         'cost_code': r'^\d{2}[-.]?\d{2,4}$',
         'wbs': r'^[\d.]+$',
